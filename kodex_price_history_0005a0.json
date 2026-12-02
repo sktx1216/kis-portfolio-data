@@ -12,8 +12,19 @@
       "slack_alert_sent": false,
       "source": "NAVER_FINANCE",
       "time": "14:28"
+    },
+    {
+      "accumulated_count": 2,
+      "alert_sent": false,
+      "average_before": 8185.0,
+      "below_average": false,
+      "date": "2026-12-02",
+      "price": 8230.0,
+      "slack_alert_sent": false,
+      "source": "NAVER_FINANCE",
+      "time": "14:28"
     }
   ],
   "symbol": "0005A0",
-  "updated_at": "2026-12-01T14:28:25.233693+09:00"
+  "updated_at": "2026-12-02T14:28:14.796573+09:00"
 }
